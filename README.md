@@ -29,3 +29,9 @@ Built with plain HTML, CSS and JavaScript on Supabase. There is no build step.
 - Agree the alert limits with the nurse lead.
 - Set up a custom email sender in Supabase, because the built-in one is meant for testing and has a low hourly limit.
 - Collect written consent that covers data stored on Supabase's servers outside Ghana.
+
+## Install on a phone
+The site can be added to a phone's home screen and then opens like an app.
+- Android (Chrome): open the site, then menu (three dots) > Add to Home screen > Install.
+- iPhone (Safari): open the site, then Share > Add to Home Screen.
+The app's own files are kept for quick start-up (`sw.js`); readings and other data always come live from Supabase.
